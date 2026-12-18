@@ -4,7 +4,7 @@ import BreadCrumb from '@/components/application/admin/BreadCrumb'
 import DataTableWrapper from '@/components/application/admin/DataTableWrapper'
 import DeleteAction from '@/components/application/admin/DeleteAction'
 import { Card, CardContent, CardHeader } from '@/components/ui/card'
-import { DT_CATEGORY_COLUMN, DT_COUPON_COLUMN, DT_CUSTOMERS_COLUMN, DT_PRODUCT_COLUMN, DT_PRODUCT_VARIANT_COLUMN } from '@/lib/column'
+import { DT_CATEGORY_COLUMN, DT_COUPON_COLUMN, DT_CUSTOMERS_COLUMN, DT_PRODUCT_COLUMN, DT_PRODUCT_VARIANT_COLUMN, DT_REVIEW_COLUMN } from '@/lib/column'
 import { columnConfig } from '@/lib/helperFunction'
 import { ADMIN_DASHBOARD, ADMIN_TRASH } from '@/routes/AdminPannelRoute'
 import { useSearchParams } from 'next/navigation'
@@ -60,6 +60,14 @@ const TRASH_CONFIG = {
     fetchUrl: '/api/v1/customers',
     exportUrl: '/api/v1/customers/export',
     deleteUrl: '/api/v1/customers'
+  },
+  review: {
+    title: 'Reviews Trash',
+    columns: DT_REVIEW_COLUMN,
+    queryKey: QUERY_KEYS.CUSTOMER,
+    fetchUrl: '/api/v1/reviews',
+    exportUrl: '/api/v1/reviews/export',
+    deleteUrl: '/api/v1/reviews'
   },
 }
 const Trash = () => {

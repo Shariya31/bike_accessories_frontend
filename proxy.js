@@ -3,7 +3,7 @@ import { jwtVerify } from "jose"
 import { USER_DASHBOARD, WEBSITE_LOGIN } from "./routes/WebsiteRoutes"
 import { ADMIN_DASHBOARD } from "./routes/AdminPannelRoute"
 
-export async function middleware(request) {
+export async function proxy(request) {
     const pathname = request.nextUrl.pathname
     const token = request.cookies.get("access_token")?.value
 

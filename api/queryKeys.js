@@ -6,5 +6,6 @@ export const QUERY_KEYS = {
   MEDIA: ["media"],
   CATEGORY: ["category"],
   COUPON: ["coupon"],
-  CUSTOMER: ["customer"]
+  CUSTOMER: ["customer"],
+  REVIEW: ["review"]
 };
