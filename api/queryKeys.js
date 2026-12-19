@@ -7,5 +7,11 @@ export const QUERY_KEYS = {
   CATEGORY: ["category"],
   COUPON: ["coupon"],
   CUSTOMER: ["customer"],
-  REVIEW: ["review"]
+  REVIEW: ["review"],
+  DASHBOARD: {
+    ALL: ["dashboard"],
+    COUNT: ["dashboard", "count"],
+    STATS: ["dashboard", "stats"],
+    CHARTS: ["dashboard", "charts"],
+  },
 };
