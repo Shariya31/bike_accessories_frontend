@@ -27,19 +27,19 @@ import {
   SheetHeader,
 } from "@/components/ui/sheet";
 
-import { bikeSidebarData } from "@/components/application/Sidebar/sidebarData";
+import { carSidebarData } from "@/components/application/Sidebar/sidebarData";
 import { useAuth } from "@/hooks/auth/useAuth";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
 import LogoutButton from "../admin/LogoutButton";
 import { DropdownMenu } from "@/components/ui/dropdown-menu";
 export function Navbar() {
-  const bikeBrands = bikeSidebarData.filter(
+  const bikeBrands = carSidebarData.filter(
     (item) =>
       !["Protections", "Lighting", "Accessories"].includes(item.title)
   );
 
-  const categories = bikeSidebarData.filter((item) =>
+  const categories = carSidebarData.filter((item) =>
     ["Protections", "Lighting", "Accessories"].includes(item.title)
   );
 

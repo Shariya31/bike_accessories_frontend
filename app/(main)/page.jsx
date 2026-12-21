@@ -1,4 +1,5 @@
 import { HeroCarousel } from '@/components/application/Carousel/HeroCarousel';
+import HeroSection from '@/components/application/HeroSection/HeroSection';
 import { ShopByBike } from '@/components/application/ShopByBike/ShopByBike';
 import React from 'react'
 
@@ -6,7 +7,8 @@ const page = () => {
   return (
     <div className="space-y-8">
       {/* HERO */}
-      <HeroCarousel />
+      {/* <HeroCarousel /> */}
+      <HeroSection/>
 
       {/* POPULAR BIKES */}
       <section>
