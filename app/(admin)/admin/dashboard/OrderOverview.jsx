@@ -25,7 +25,12 @@ const chartData = [
     { month: "March", amount: 237 },
     { month: "April", amount: 73 },
     { month: "May", amount: 209 },
-    { month: "June", amount: 214 },
+    { month: "July", amount: 114 },
+    { month: "August", amount: 234 },
+    { month: "September", amount: 94 },
+    { month: "October", amount: 134 },
+    { month: "November", amount: 244 },
+    { month: "December", amount: 204 },
 ]
 
 const chartConfig = {
