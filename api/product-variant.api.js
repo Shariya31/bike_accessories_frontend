@@ -15,19 +15,10 @@ export const createProductVariantApi = (data) =>
 export const getProductVariantById = (id) =>
   API.get(`/api/v1/product-variant/get-product-variant/${id}`)
 
-export const updateProductVariantApi = async ({ _id, product, sku, color, size, mrp, sellingPrice, discountPercentage, media }) => {
-  const { data } = await API.put(`/api/v1/product-variant/update`, {
-    payload: {
-      _id,
-      product,
-      sku,
-      color,
-      size,
-      mrp,
-      sellingPrice,
-      discountPercentage,
-      media,
-    }
-  })
-  return data
-}
+export const updateProductVariantApi = async (values) => {
+    const { data } = await API.put('/api/v1/product-variant/update', {
+        payload: values
+    });
+
+    return data;
+};
