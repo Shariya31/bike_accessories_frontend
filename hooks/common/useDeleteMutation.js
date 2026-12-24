@@ -26,7 +26,7 @@ const useDeleteMutation = (query_key) => {
     },
 
     onError: (error) => {
-      showToast('error', error.message)
+      showToast('error', error.message ||  error?.response?.data?.message || "Something went wrong")
     }
   })
 }
